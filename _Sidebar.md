@@ -8,3 +8,7 @@
 # Teaching Tool
 
 * [Main Window Overview ](https://github.com/jfoot/Transformations/wiki/Teaching-Tool-(Main-Window))
+* [Translation](https://github.com/jfoot/Transformations/wiki/Translation)
+* [Reflection](https://github.com/jfoot/Transformations/wiki/Reflection)
+* [Rotation](https://github.com/jfoot/Transformations/wiki/Rotation)
+* [Enlargement](https://github.com/jfoot/Transformations/wiki/Enlargement)
