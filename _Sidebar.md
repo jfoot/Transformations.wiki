@@ -1,0 +1,8 @@
+# [Home](https://github.com/jfoot/Transformations/wiki)
+
+# Getting Started
+* [Installation](https://github.com/jfoot/Transformations/wiki/Installation)
+
+* [Settings & Database Configuration](https://github.com/jfoot/Transformations/wiki/Settings-&-Database-Configuration)
+
+# Teaching Tool
