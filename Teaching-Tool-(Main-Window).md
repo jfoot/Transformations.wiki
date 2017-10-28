@@ -1,6 +1,6 @@
 # 4.0	TEACHING TOOLS
 
-![Main Window](https://i.imgur.com/eCQcjMr.png)
+![Main Window](https://i.imgur.com/39dRm60.png?1)
 
 Transformations™ has two main functionalities: teaching and testing students’ knowledge of transformations. Upon starting the application, you will be automatically sent to the teaching zone. Here you can spawn a variety of shapes and perform a variety of transformation upon them.
 
