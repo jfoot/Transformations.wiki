@@ -6,3 +6,5 @@
 * [Settings & Database Configuration](https://github.com/jfoot/Transformations/wiki/Settings-&-Database-Configuration)
 
 # Teaching Tool
+
+* [Main Window Overview ](https://github.com/jfoot/Transformations/wiki/Teaching-Tool-(Main-Window))
