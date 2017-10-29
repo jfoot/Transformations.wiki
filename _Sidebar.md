@@ -4,7 +4,6 @@
 
 # Getting Started
 * [Installation](https://github.com/jfoot/Transformations/wiki/Installation)
-
 * [Settings & Database Configuration](https://github.com/jfoot/Transformations/wiki/Settings-&-Database-Configuration)
 
 # [Accounts](https://github.com/jfoot/Transformations/wiki/Accounts)
