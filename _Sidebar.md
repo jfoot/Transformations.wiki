@@ -5,6 +5,12 @@
 
 * [Settings & Database Configuration](https://github.com/jfoot/Transformations/wiki/Settings-&-Database-Configuration)
 
+# [Accounts](https://github.com/jfoot/Transformations/wiki/Accounts)
+
+* [General Account Management](https://github.com/jfoot/Transformations/wiki/General-Account-Management)
+* [Teacher Account Creation](https://github.com/jfoot/Transformations/wiki/Teacher-Account-Creation)
+* [Student Account Creation](https://github.com/jfoot/Transformations/wiki/Student-Account-Creation)
+
 # Teaching Tool
 
 * [Main Window Overview ](https://github.com/jfoot/Transformations/wiki/Teaching-Tool-(Main-Window))
@@ -13,10 +19,6 @@
 * [Rotation](https://github.com/jfoot/Transformations/wiki/Rotation)
 * [Enlargement](https://github.com/jfoot/Transformations/wiki/Enlargement)
 
-# [Accounts](https://github.com/jfoot/Transformations/wiki/Accounts)
-
-* [General Account Management](https://github.com/jfoot/Transformations/wiki/General-Account-Management)
-* [Teacher Account Creation](https://github.com/jfoot/Transformations/wiki/Teacher-Account-Creation)
-* [Student Account Creation](https://github.com/jfoot/Transformations/wiki/Student-Account-Creation)
-
-# Testing Tools
+# [Testing Tools](https://github.com/jfoot/Transformations/wiki/Testing-Tools)
+* [Exam Panel Overview ](https://github.com/jfoot/Transformations/wiki/Exam-Panel-Overview)
+* [Exam Environment](https://github.com/jfoot/Transformations/wiki/Exam-Environment)
