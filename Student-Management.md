@@ -1,0 +1,2 @@
+# Student Management
+To access student management, go to account and select “Student Manager”. Beforehand ensure that you are logged into your teacher account; if you do not already have a teacher account refer to the Accounts section.
