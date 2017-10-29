@@ -22,3 +22,8 @@
 # [Testing Tools](https://github.com/jfoot/Transformations/wiki/Testing-Tools)
 * [Exam Panel Overview ](https://github.com/jfoot/Transformations/wiki/Exam-Panel-Overview)
 * [Exam Environment](https://github.com/jfoot/Transformations/wiki/Exam-Environment)
+
+# [Student Management ](https://github.com/jfoot/Transformations/wiki/Student-Management)
+* [Class Editor](https://github.com/jfoot/Transformations/wiki/Class-Editor)
+* [Class Viewer](https://github.com/jfoot/Transformations/wiki/Class-Viewer)
+* [Exam Results Viewer](https://github.com/jfoot/Transformations/wiki/Exam-Results-Viewer)
