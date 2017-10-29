@@ -33,3 +33,5 @@
 * [Error Messages](https://github.com/jfoot/Transformations/wiki/Error-Messages)
 * [Database Management ](https://github.com/jfoot/Transformations/wiki/Database-Management)
 * [TroubleShooting Tool](https://github.com/jfoot/Transformations/wiki/TroubleShooting-Tool)
+
+# [Glossary](https://github.com/jfoot/Transformations/wiki/Glossary)
