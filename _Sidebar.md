@@ -1,4 +1,6 @@
 # [Home](https://github.com/jfoot/Transformations/wiki)
+* _[About](https://github.com/jfoot/Transformations/wiki/About)_
+* _[License (Terms and Conditions)](https://github.com/jfoot/Transformations/wiki/License-(Terms-and-Conditions))_
 
 # Getting Started
 * [Installation](https://github.com/jfoot/Transformations/wiki/Installation)
