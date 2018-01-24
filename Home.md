@@ -1,5 +1,5 @@
 # DOWNLOAD LATEST RELEASE
-Dowloads for the program installer can be found under the release tab of the "Code" page or simply [Click Here](https://github.com/jfoot/Transformations/releases/) 
+Downloads for the program installer can be found under the release tab of the "Code" page or simply [Click Here](https://github.com/jfoot/Transformations/releases/) 
 
 # 1.0	GENERAL INFORMATION 
 
