@@ -1,3 +1,6 @@
+# WINDOWS STORE
+This program has been submitted to the Windows Store and should hopefully soon be available there for easier installation and updating!
+
 # DOWNLOAD LATEST RELEASE
 Downloads for the program installer can be found under the release tab of the "Code" page or simply [Click Here](https://github.com/jfoot/Transformations/releases/) 
 
