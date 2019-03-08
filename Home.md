@@ -1,8 +1,7 @@
-# WINDOWS STORE
-This program has been submitted to the Windows Store and should hopefully soon be available there for easier installation and updating!
+# DOWNLOAD LATEST RELEASE FROM THE WINDOWS STORE
+<a href='//www.microsoft.com/store/apps/9PLTGBZTCDFL?cid=storebadge&ocid=badge'><img src='https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png' alt='English badge' style='width: 120px; height: 104px;'/></a>
 
-# DOWNLOAD LATEST RELEASE
-Downloads for the program installer can be found under the release tab of the "Code" page or simply [Click Here](https://github.com/jfoot/Transformations/releases/) 
+The most upto date version of the program and easiest way to instal it and recieve updates is through the Windows Store. If you are however running an old version of Windows, such as 7 or 8 you can download the .exe file under the release tab of the "Code" page or simply [Click Here](https://github.com/jfoot/Transformations/releases/).
 
 # 1.0	GENERAL INFORMATION 
 
