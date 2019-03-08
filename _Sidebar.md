@@ -3,7 +3,7 @@
 * _[License (Terms and Conditions)](https://github.com/jfoot/Transformations/wiki/License-(Terms-and-Conditions))_
 
 # Getting Started
-* [Installation](https://github.com/jfoot/Transformations/wiki/Installation)
+* [Installation](https://github.com/jfoot/Transformations/wiki/Installation-(OUT-DATED))
 * [Settings & Database Configuration](https://github.com/jfoot/Transformations/wiki/Settings-&-Database-Configuration)
 
 # [Accounts](https://github.com/jfoot/Transformations/wiki/Accounts)
