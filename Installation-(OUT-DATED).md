@@ -2,6 +2,8 @@ The below information on installation is now outdated, please download the progr
 
 <a href='//www.microsoft.com/store/apps/9PLTGBZTCDFL?cid=storebadge&ocid=badge'><img src='https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png' alt='English badge' style='width: 120px; height: 104px;'/></a>
 
+***
+
 <strike>
 Below details how to install the program using the official installer pre-compiled and available under the release tabs of this GitHub page([here](https://github.com/jfoot/Transformations/releases)). If you would like to edit the source code or create your own installer you may, so long as it abides by the licensing agreement.
 
